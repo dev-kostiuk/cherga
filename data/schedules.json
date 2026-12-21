@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:08:20.543Z",
+  "generatedAt": "2026-12-21T01:28:16.429Z",
   "operators": [
     {
       "id": "kyiv",
@@ -9,7 +9,7 @@
       "oblastSlug": "kyiv-city",
       "sourceName": "Yasno",
       "sourceUrl": "https://yasno.com.ua",
-      "fetchedAt": "2026-12-20T22:07:32.549Z",
+      "fetchedAt": "2026-12-21T01:27:32.290Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -3804,7 +3804,7 @@
       "oblastSlug": "kyiv",
       "sourceName": "ДТЕК",
       "sourceUrl": "https://www.dtek-krem.com.ua",
-      "fetchedAt": "2026-12-20T22:07:32.892Z",
+      "fetchedAt": "2026-12-21T01:27:32.631Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -4603,7 +4603,7 @@
       "oblastSlug": "dnipro",
       "sourceName": "Yasno",
       "sourceUrl": "https://yasno.com.ua",
-      "fetchedAt": "2026-12-20T22:07:33.247Z",
+      "fetchedAt": "2026-12-21T01:27:32.956Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -5752,7 +5752,7 @@
       "oblastSlug": "dnipro",
       "sourceName": "Yasno",
       "sourceUrl": "https://cek.dp.ua",
-      "fetchedAt": "2026-12-20T22:07:33.708Z",
+      "fetchedAt": "2026-12-21T01:27:33.322Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -7322,7 +7322,7 @@
       "oblastSlug": "zaporizhzhia",
       "sourceName": "Запоріжжяобленерго",
       "sourceUrl": "https://www.zoe.com.ua",
-      "fetchedAt": "2026-12-20T22:07:55.027Z",
+      "fetchedAt": "2026-12-21T01:27:54.642Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -8093,7 +8093,7 @@
       "oblastSlug": "ivano-frankivsk",
       "sourceName": "Прикарпаттяобленерго",
       "sourceUrl": "https://oe.if.ua",
-      "fetchedAt": "2026-12-20T22:08:02.999Z",
+      "fetchedAt": "2026-12-21T01:28:00.371Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -8864,7 +8864,7 @@
       "oblastSlug": "kirovohrad",
       "sourceName": "Кіровоградобленерго",
       "sourceUrl": "https://kiroe.com.ua",
-      "fetchedAt": "2026-12-20T22:08:04.003Z",
+      "fetchedAt": "2026-12-21T01:28:01.081Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -9663,7 +9663,7 @@
       "oblastSlug": "mykolaiv",
       "sourceName": "Миколаївобленерго",
       "sourceUrl": "https://off.energy.mk.ua",
-      "fetchedAt": "2026-12-20T22:08:04.515Z",
+      "fetchedAt": "2026-12-21T01:28:01.603Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -10434,7 +10434,7 @@
       "oblastSlug": "odesa",
       "sourceName": "ДТЕК",
       "sourceUrl": "https://www.dtek-oem.com.ua",
-      "fetchedAt": "2026-12-20T22:08:04.847Z",
+      "fetchedAt": "2026-12-21T01:28:01.933Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -11976,14 +11976,14 @@
       "oblastSlug": "rivne",
       "sourceName": "Рівнеобленерго",
       "sourceUrl": "https://www.roe.vsei.ua/disconnections",
-      "fetchedAt": "2026-12-20T22:08:17.418Z",
+      "fetchedAt": "2026-12-21T01:28:13.675Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12046,7 +12046,7 @@
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12109,7 +12109,7 @@
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12172,7 +12172,7 @@
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12235,7 +12235,7 @@
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12298,7 +12298,7 @@
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12361,7 +12361,7 @@
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12424,7 +12424,7 @@
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12487,7 +12487,7 @@
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12550,7 +12550,7 @@
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12613,7 +12613,7 @@
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -12676,7 +12676,7 @@
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-21T00:00:00+02:00",
+          "updated": "2026-12-21T03:00:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -13560,7 +13560,7 @@
       "oblastSlug": "khmelnytskyi",
       "sourceName": "Хмельницькобленерго",
       "sourceUrl": "https://hoe.com.ua",
-      "fetchedAt": "2026-12-20T22:08:18.279Z",
+      "fetchedAt": "2026-12-21T01:28:14.463Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -14331,7 +14331,7 @@
       "oblastSlug": "cherkasy",
       "sourceName": "Черкасиобленерго",
       "sourceUrl": "https://www.cherkasyoblenergo.com",
-      "fetchedAt": "2026-12-20T22:08:19.460Z",
+      "fetchedAt": "2026-12-21T01:28:15.293Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -15873,14 +15873,14 @@
       "oblastSlug": "chernihiv",
       "sourceName": "Чернігівобленерго",
       "sourceUrl": "https://chernihivoblenergo.com.ua",
-      "fetchedAt": "2026-12-20T22:08:20.243Z",
+      "fetchedAt": "2026-12-21T01:28:16.130Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -15943,7 +15943,7 @@
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16006,7 +16006,7 @@
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16069,7 +16069,7 @@
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16132,7 +16132,7 @@
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16195,7 +16195,7 @@
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16258,7 +16258,7 @@
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16321,7 +16321,7 @@
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16384,7 +16384,7 @@
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16447,7 +16447,7 @@
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16510,7 +16510,7 @@
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
@@ -16573,7 +16573,7 @@
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-20T20:48:00+02:00",
+          "updated": "2026-12-21T00:01:00+02:00",
           "today": {
             "date": "2026-12-21",
             "status": "applies",
