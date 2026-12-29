@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:42:49.617Z",
+  "generatedAt": "2026-12-29T23:04:02.588Z",
   "operators": [
     {
       "id": "kyiv",
@@ -9,7 +9,7 @@
       "oblastSlug": "kyiv-city",
       "sourceName": "Yasno",
       "sourceUrl": "https://yasno.com.ua",
-      "fetchedAt": "2026-12-29T17:42:00.433Z",
+      "fetchedAt": "2026-12-29T23:03:25.350Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -18,12 +18,12 @@
           "queue": "1.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -32,12 +32,12 @@
           "queue": "2.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -46,12 +46,12 @@
           "queue": "3.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -60,12 +60,12 @@
           "queue": "4.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -74,12 +74,12 @@
           "queue": "5.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -88,12 +88,12 @@
           "queue": "6.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -102,12 +102,12 @@
           "queue": "7.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -116,12 +116,12 @@
           "queue": "8.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -130,12 +130,12 @@
           "queue": "9.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -144,12 +144,12 @@
           "queue": "10.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -158,12 +158,12 @@
           "queue": "11.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -172,12 +172,12 @@
           "queue": "12.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -186,12 +186,12 @@
           "queue": "13.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -200,12 +200,12 @@
           "queue": "14.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -214,12 +214,12 @@
           "queue": "15.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -228,12 +228,12 @@
           "queue": "16.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -242,12 +242,12 @@
           "queue": "17.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -256,12 +256,12 @@
           "queue": "18.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -270,12 +270,12 @@
           "queue": "19.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -284,12 +284,12 @@
           "queue": "20.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -298,12 +298,12 @@
           "queue": "21.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -312,12 +312,12 @@
           "queue": "22.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -326,12 +326,12 @@
           "queue": "23.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -340,12 +340,12 @@
           "queue": "24.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -354,12 +354,12 @@
           "queue": "25.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -368,12 +368,12 @@
           "queue": "26.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -382,12 +382,12 @@
           "queue": "27.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -396,12 +396,12 @@
           "queue": "28.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -410,12 +410,12 @@
           "queue": "29.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -424,12 +424,12 @@
           "queue": "30.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -438,12 +438,12 @@
           "queue": "31.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -452,12 +452,12 @@
           "queue": "32.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -466,12 +466,12 @@
           "queue": "33.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -480,12 +480,12 @@
           "queue": "34.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -494,12 +494,12 @@
           "queue": "35.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -508,12 +508,12 @@
           "queue": "36.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -522,12 +522,12 @@
           "queue": "37.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -536,12 +536,12 @@
           "queue": "38.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -550,12 +550,12 @@
           "queue": "39.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -564,12 +564,12 @@
           "queue": "40.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -578,12 +578,12 @@
           "queue": "41.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -592,12 +592,12 @@
           "queue": "42.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -606,12 +606,12 @@
           "queue": "43.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -620,12 +620,12 @@
           "queue": "44.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -634,12 +634,12 @@
           "queue": "45.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -648,12 +648,12 @@
           "queue": "46.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -662,12 +662,12 @@
           "queue": "47.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -676,12 +676,12 @@
           "queue": "48.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -690,12 +690,12 @@
           "queue": "49.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -704,12 +704,12 @@
           "queue": "50.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -718,12 +718,12 @@
           "queue": "51.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -732,12 +732,12 @@
           "queue": "52.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -746,12 +746,12 @@
           "queue": "53.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -760,12 +760,12 @@
           "queue": "54.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -774,12 +774,12 @@
           "queue": "55.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -788,12 +788,12 @@
           "queue": "56.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -802,12 +802,12 @@
           "queue": "57.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -816,12 +816,12 @@
           "queue": "58.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -830,12 +830,12 @@
           "queue": "59.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -844,12 +844,12 @@
           "queue": "60.1",
           "updated": "2026-12-28T06:46:23+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "emergency",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "emergency",
             "slots": []
           }
@@ -1663,16 +1663,16 @@
       "oblastSlug": "dnipro",
       "sourceName": "Yasno",
       "sourceUrl": "https://yasno.com.ua",
-      "fetchedAt": "2026-12-29T17:42:01.114Z",
+      "fetchedAt": "2026-12-29T23:03:26.040Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -1687,12 +1687,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
               0,
               0,
               0,
@@ -1722,20 +1716,26 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -1750,26 +1750,26 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -1789,16 +1789,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -1813,55 +1813,55 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -1888,12 +1888,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -1911,20 +1905,26 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -1939,6 +1939,21 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -1957,37 +1972,22 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2002,6 +2002,22 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -2013,22 +2029,6 @@
               1,
               1,
               1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -2041,16 +2041,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "7.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2065,18 +2065,12 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -2098,22 +2092,28 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "8.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2132,16 +2132,10 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
-              1,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -2161,22 +2155,28 @@
               1,
               1,
               1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "9.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2202,12 +2202,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -2226,20 +2220,26 @@
               1,
               1,
               1,
-              1
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "10.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2259,12 +2259,10 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
+              1,
               1,
               1,
               1,
@@ -2286,23 +2284,25 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "11.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2322,16 +2322,10 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
-              0,
-              0,
+              1,
+              1,
               1,
               1,
               1,
@@ -2349,23 +2343,29 @@
               0,
               0,
               0,
-              0,
-              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "12.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2385,20 +2385,14 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -2415,20 +2409,26 @@
               1,
               1,
               1,
-              1
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "13.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2455,20 +2455,20 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -2482,205 +2482,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "14.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
             "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "15.1",
-          "updated": "2026-12-29T14:45:01+00:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "16.1",
-          "updated": "2026-12-29T14:45:01+00:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "17.1",
-          "updated": "2026-12-29T14:45:01+00:00",
-          "today": {
-            "date": "2026-12-29",
             "status": "applies",
             "slots": [
               0,
@@ -2727,23 +2538,23 @@
               0,
               0,
               0,
-              1,
+              0,
               1,
               1,
               1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
-          "queue": "18.1",
-          "updated": "2026-12-29T14:45:01+00:00",
+          "queue": "15.1",
+          "updated": "2026-12-29T20:30:02+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2769,6 +2580,132 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "16.1",
+          "updated": "2026-12-29T20:30:02+00:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "17.1",
+          "updated": "2026-12-29T20:30:02+00:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               1,
               1,
               0,
@@ -2797,7 +2734,70 @@
             ]
           },
           "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "18.1",
+          "updated": "2026-12-29T20:30:02+00:00",
+          "today": {
             "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -2812,16 +2812,16 @@
       "oblastSlug": "dnipro",
       "sourceName": "Yasno",
       "sourceUrl": "https://cek.dp.ua",
-      "fetchedAt": "2026-12-29T17:42:01.430Z",
+      "fetchedAt": "2026-12-29T23:03:26.527Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2836,17 +2836,11 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -2864,6 +2858,12 @@
               1,
               1,
               1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
               0,
               0,
               0,
@@ -2875,16 +2875,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2899,12 +2899,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
               1,
               1,
               1,
@@ -2924,13 +2918,19 @@
               0,
               0,
               0,
+              0,
               1,
               1,
               1,
               1,
               1,
               1,
-              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -2938,16 +2938,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -2966,13 +2966,7 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
+              0,
               0,
               0,
               0,
@@ -2994,6 +2988,12 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -3001,16 +3001,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3025,12 +3025,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
               1,
               1,
               1,
@@ -3057,6 +3051,12 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -3064,16 +3064,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3093,12 +3093,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -3120,23 +3114,29 @@
               0,
               0,
               0,
-              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3156,12 +3156,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -3185,21 +3179,27 @@
               0,
               1,
               1,
-              1,
-              1
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3240,29 +3240,29 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
-              1
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3282,12 +3282,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -3312,20 +3306,26 @@
               1,
               1,
               1,
-              1
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3352,12 +3352,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -3375,20 +3369,26 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3403,14 +3403,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -3428,6 +3420,14 @@
               1,
               1,
               1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -3442,16 +3442,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3466,55 +3466,55 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T05:43:01+00:00",
+          "updated": "2026-12-29T19:55:57+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3529,12 +3529,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
               0,
               0,
               0,
@@ -3564,11 +3558,17 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -3597,16 +3597,16 @@
       "oblastSlug": "zhytomyr",
       "sourceName": "Житомиробленерго",
       "sourceUrl": "https://www.ztoe.com.ua",
-      "fetchedAt": "2026-12-29T02:08:56.955Z",
+      "fetchedAt": "2026-12-29T23:03:27.789Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3660,16 +3660,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3723,16 +3723,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3786,16 +3786,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3849,16 +3849,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3912,16 +3912,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -3975,16 +3975,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4038,16 +4038,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4101,16 +4101,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4164,16 +4164,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4227,16 +4227,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4290,16 +4290,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T04:00:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4353,7 +4353,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -4382,16 +4382,16 @@
       "oblastSlug": "zaporizhzhia",
       "sourceName": "Запоріжжяобленерго",
       "sourceUrl": "https://www.zoe.com.ua",
-      "fetchedAt": "2026-12-29T17:42:22.762Z",
+      "fetchedAt": "2026-12-29T23:03:38.656Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4445,16 +4445,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4508,16 +4508,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4533,6 +4533,22 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -4541,6 +4557,8 @@
               1,
               1,
               1,
+              1,
+              1,
               0,
               0,
               0,
@@ -4549,38 +4567,20 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4634,16 +4634,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4657,6 +4657,16 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -4674,39 +4684,29 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4738,16 +4738,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -4756,20 +4746,30 @@
               0,
               0,
               0,
-              0
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4785,6 +4785,15 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
               1,
               1,
               1,
@@ -4810,29 +4819,20 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4882,20 +4882,20 @@
               0,
               0,
               0,
-              1
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4929,36 +4929,36 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
               0,
               0,
               0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -4974,6 +4974,69 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "6.1",
+          "updated": "2026-12-30T22:13:00+02:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
               1,
               1,
               1,
@@ -5012,79 +5075,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "6.1",
-          "updated": "2026-12-29T18:02:00+02:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T18:02:00+02:00",
+          "updated": "2026-12-30T22:13:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5098,15 +5098,9 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
               1,
               1,
               1,
@@ -5134,11 +5128,17 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5153,7 +5153,7 @@
       "oblastSlug": "ivano-frankivsk",
       "sourceName": "Прикарпаттяобленерго",
       "sourceUrl": "https://oe.if.ua",
-      "fetchedAt": "2026-12-29T17:42:30.139Z",
+      "fetchedAt": "2026-12-29T23:03:45.226Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -5162,12 +5162,12 @@
           "queue": "1.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5176,12 +5176,12 @@
           "queue": "1.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5190,12 +5190,12 @@
           "queue": "2.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5204,12 +5204,12 @@
           "queue": "2.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5218,12 +5218,12 @@
           "queue": "3.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5232,12 +5232,12 @@
           "queue": "3.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5246,12 +5246,12 @@
           "queue": "4.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5260,12 +5260,12 @@
           "queue": "4.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5274,12 +5274,12 @@
           "queue": "5.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5288,12 +5288,12 @@
           "queue": "5.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5302,12 +5302,12 @@
           "queue": "6.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5316,12 +5316,12 @@
           "queue": "6.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -5336,16 +5336,16 @@
       "oblastSlug": "kirovohrad",
       "sourceName": "Кіровоградобленерго",
       "sourceUrl": "https://kiroe.com.ua",
-      "fetchedAt": "2026-12-29T17:42:30.948Z",
+      "fetchedAt": "2026-12-29T23:03:46.071Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5362,14 +5362,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -5388,6 +5380,14 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -5399,16 +5399,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5425,6 +5425,14 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
               1,
               1,
               0,
@@ -5439,8 +5447,189 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "2.1",
+          "updated": "2026-12-29T19:40:03+00:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "2.2",
+          "updated": "2026-12-29T19:40:03+00:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "3.1",
+          "updated": "2026-12-29T19:40:03+00:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
               1,
               1,
               0,
@@ -5462,205 +5651,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "2.1",
-          "updated": "2026-12-29T17:36:00+00:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "2.2",
-          "updated": "2026-12-29T17:36:00+00:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "3.1",
-          "updated": "2026-12-29T17:36:00+00:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5675,14 +5675,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -5710,20 +5702,28 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5742,18 +5742,10 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
-              0,
-              0,
+              1,
+              1,
               0,
               0,
               0,
@@ -5770,6 +5762,14 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -5777,16 +5777,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5805,14 +5805,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -5833,6 +5825,14 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -5840,16 +5840,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5868,22 +5868,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -5896,6 +5880,22 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -5903,16 +5903,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5931,6 +5931,14 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -5939,18 +5947,10 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -5966,16 +5966,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -5994,6 +5994,14 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -6014,14 +6022,6 @@
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6029,16 +6029,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T17:36:00+00:00",
+          "updated": "2026-12-29T19:40:03+00:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6057,6 +6057,14 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -6077,14 +6085,6 @@
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6092,7 +6092,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6135,7 +6135,7 @@
       "oblastSlug": "mykolaiv",
       "sourceName": "Миколаївобленерго",
       "sourceUrl": "https://off.energy.mk.ua",
-      "fetchedAt": "2026-12-29T17:42:33.803Z",
+      "fetchedAt": "2026-12-29T23:03:46.645Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -6144,7 +6144,7 @@
           "queue": "1.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6163,14 +6163,10 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              2,
+              1,
+              1,
+              2,
               0,
               0,
               0,
@@ -6183,6 +6179,10 @@
               1,
               1,
               2,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -6198,7 +6198,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6207,7 +6207,7 @@
           "queue": "1.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6238,6 +6238,10 @@
               0,
               0,
               0,
+              2,
+              1,
+              1,
+              2,
               0,
               0,
               0,
@@ -6250,10 +6254,6 @@
               1,
               1,
               2,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6261,7 +6261,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6270,7 +6270,7 @@
           "queue": "2.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6289,6 +6289,12 @@
               0,
               0,
               0,
+              2,
+              1,
+              1,
+              2,
+              0,
+              0,
               0,
               0,
               0,
@@ -6310,13 +6316,7 @@
               2,
               1,
               1,
-              1,
-              1,
               2,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6324,7 +6324,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6333,17 +6333,9 @@
           "queue": "2.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6383,11 +6375,19 @@
               2,
               1,
               1,
-              2
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6396,7 +6396,7 @@
           "queue": "3.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6419,26 +6419,26 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               2,
               1,
               1,
               2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -6450,7 +6450,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6459,7 +6459,7 @@
           "queue": "3.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6478,26 +6478,26 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               2,
               1,
               1,
               2,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6513,7 +6513,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6522,7 +6522,7 @@
           "queue": "4.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6541,26 +6541,26 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               2,
               1,
               1,
               2,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -6576,7 +6576,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -6585,70 +6585,7 @@
           "queue": "4.2",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              2,
-              1,
-              1,
-              2,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
             "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "5.1",
-          "updated": null,
-          "today": {
-            "date": "2026-12-29",
             "status": "applies",
             "slots": [
               0,
@@ -6671,134 +6608,8 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               2,
               1,
-              1,
-              2,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "5.2",
-          "updated": null,
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              2,
-              1,
-              1,
-              2,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "6.1",
-          "updated": null,
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              2,
               1,
               2,
               0,
@@ -6828,16 +6639,79 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
-          "queue": "6.2",
+          "queue": "5.1",
           "updated": null,
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "5.2",
+          "updated": null,
+          "today": {
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -6876,14 +6750,14 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
               2,
               1,
               1,
               2,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -6891,7 +6765,133 @@
             ]
           },
           "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "6.1",
+          "updated": null,
+          "today": {
             "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "6.2",
+          "updated": null,
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -8448,175 +8448,175 @@
       "oblastSlug": "rivne",
       "sourceName": "Рівнеобленерго",
       "sourceUrl": "https://www.roe.vsei.ua/disconnections",
-      "fetchedAt": "2026-12-29T17:42:46.648Z",
+      "fetchedAt": "2026-12-29T23:03:59.552Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T19:30:00+02:00",
+          "updated": "2026-12-30T01:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "waiting",
             "slots": []
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -9444,16 +9444,16 @@
       "oblastSlug": "khmelnytskyi",
       "sourceName": "Хмельницькобленерго",
       "sourceUrl": "https://hoe.com.ua",
-      "fetchedAt": "2026-12-29T17:42:47.519Z",
+      "fetchedAt": "2026-12-29T23:04:00.434Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9484,22 +9484,22 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -9507,16 +9507,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9553,16 +9553,16 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -9570,16 +9570,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9598,28 +9598,28 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -9633,16 +9633,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9661,28 +9661,28 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -9696,16 +9696,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9736,22 +9736,22 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -9759,16 +9759,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9799,22 +9799,22 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -9822,16 +9822,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9850,12 +9850,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -9878,23 +9872,92 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "5.1",
+          "updated": "2026-12-30T22:00:00+02:00",
+          "today": {
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -9919,12 +9982,75 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
+              1,
+              1
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "5.2",
+          "updated": "2026-12-30T22:00:00+02:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -9948,142 +10074,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "5.1",
-          "updated": "2026-12-29T21:14:00+02:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "5.2",
-          "updated": "2026-12-29T21:14:00+02:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -10108,22 +10108,22 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -10137,16 +10137,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T21:14:00+02:00",
+          "updated": "2026-12-30T22:00:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -10171,22 +10171,22 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -10200,7 +10200,7 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -10215,22 +10215,20 @@
       "oblastSlug": "cherkasy",
       "sourceName": "Черкасиобленерго",
       "sourceUrl": "https://www.cherkasyoblenergo.com",
-      "fetchedAt": "2026-12-29T17:42:48.559Z",
+      "fetchedAt": "2026-12-29T23:04:01.408Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               1,
               1,
-              1,
-              1,
               0,
               0,
               0,
@@ -10239,20 +10237,14 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
               0,
               0,
               1,
               1,
               1,
               1,
-              1,
-              1,
+              0,
+              0,
               0,
               0,
               0,
@@ -10271,33 +10263,33 @@
               0,
               0,
               0,
-              0,
-              0,
               1,
-              1
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -10312,6 +10304,18 @@
               0,
               0,
               0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -10324,16 +10328,12 @@
               0,
               0,
               0,
-              0,
-              0,
               1,
               1,
               1,
               1,
               1,
               1,
-              0,
-              0,
               0,
               0,
               0,
@@ -10341,30 +10341,24 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
               1,
+              0,
+              0,
               0,
               0,
               0,
@@ -10379,8 +10373,6 @@
               1,
               1,
               1,
-              0,
-              0,
               0,
               0,
               0,
@@ -10400,22 +10392,32 @@
               1,
               1,
               1,
-              1
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
+              1,
+              1,
               0,
               0,
               0,
@@ -10450,6 +10452,8 @@
               0,
               0,
               0,
+              0,
+              0,
               1,
               1,
               1,
@@ -10459,38 +10463,22 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              1,
-              1
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -10503,12 +10491,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -10525,41 +10507,51 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -10589,20 +10581,28 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -10611,14 +10611,6 @@
               0,
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
               1,
               1,
               1,
@@ -10641,6 +10633,8 @@
               0,
               0,
               0,
+              0,
+              0,
               1,
               1,
               1,
@@ -10651,21 +10645,27 @@
               0,
               0,
               0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -10678,6 +10678,10 @@
               0,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -10711,40 +10715,26 @@
               1,
               1,
               1,
-              1,
-              0,
-              0,
-              0,
-              0
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -10753,8 +10743,10 @@
               1,
               1,
               1,
-              1,
-              1,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -10778,24 +10770,38 @@
               1,
               1,
               0,
-              0
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
               0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
               0,
               0,
               0,
@@ -10834,39 +10840,27 @@
               0,
               0,
               0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
               0,
               0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
               0,
               0,
               0,
@@ -10879,10 +10873,6 @@
               1,
               1,
               1,
-              0,
-              0,
-              0,
-              0,
               0,
               0,
               0,
@@ -10903,31 +10893,35 @@
               1,
               1,
               1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-28",
+          "updated": "2026-12-29",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -10938,14 +10932,12 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
+              1,
+              1,
+              1,
+              1,
               0,
               0,
               0,
@@ -10966,12 +10958,20 @@
               1,
               1,
               1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
@@ -11757,32 +11757,18 @@
       "oblastSlug": "chernihiv",
       "sourceName": "Чернігівобленерго",
       "sourceUrl": "https://chernihivoblenergo.com.ua",
-      "fetchedAt": "2026-12-29T17:42:49.317Z",
+      "fetchedAt": "2026-12-29T23:04:02.287Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               1,
               1,
               1,
@@ -11797,6 +11783,13 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -11816,29 +11809,29 @@
               1,
               1,
               1,
-              1
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
               1,
               1,
               1,
@@ -11860,6 +11853,13 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -11874,25 +11874,25 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               1,
@@ -11916,13 +11916,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -11942,29 +11935,43 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -11998,27 +12005,20 @@
               1,
               1,
               1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -12028,6 +12028,13 @@
               0,
               0,
               0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -12061,27 +12068,20 @@
               0,
               0,
               0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -12091,13 +12091,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -12126,34 +12119,34 @@
               1,
               1,
               1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
-              0,
-              0,
-              0,
-              0
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -12194,22 +12187,43 @@
               1,
               1,
               1,
-              1
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               1,
               1,
               1,
@@ -12217,6 +12231,181 @@
               1,
               1,
               1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "5.1",
+          "updated": "2026-12-30T00:03:00+02:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "5.2",
+          "updated": "2026-12-30T00:03:00+02:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "tomorrow": {
+            "date": "2026-12-31",
+            "status": "waiting",
+            "slots": []
+          }
+        },
+        {
+          "queue": "6.1",
+          "updated": "2026-12-30T00:03:00+02:00",
+          "today": {
+            "date": "2026-12-30",
+            "status": "applies",
+            "slots": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
               0,
               0,
               0,
@@ -12261,205 +12450,16 @@
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "5.1",
-          "updated": "2026-12-29T15:33:00+02:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "5.2",
-          "updated": "2026-12-29T15:33:00+02:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
-            "status": "waiting",
-            "slots": []
-          }
-        },
-        {
-          "queue": "6.1",
-          "updated": "2026-12-29T15:33:00+02:00",
-          "today": {
-            "date": "2026-12-29",
-            "status": "applies",
-            "slots": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-29T15:33:00+02:00",
+          "updated": "2026-12-30T00:03:00+02:00",
           "today": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "status": "applies",
             "slots": [
               0,
@@ -12469,13 +12469,6 @@
               0,
               0,
               0,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
               0,
               0,
               0,
@@ -12509,11 +12502,18 @@
               0,
               0,
               0,
-              0
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
             ]
           },
           "tomorrow": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "status": "waiting",
             "slots": []
           }
