@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:04:02.588Z",
+  "generatedAt": "2026-12-30T03:38:38.807Z",
   "operators": [
     {
       "id": "kyiv",
@@ -9,7 +9,7 @@
       "oblastSlug": "kyiv-city",
       "sourceName": "Yasno",
       "sourceUrl": "https://yasno.com.ua",
-      "fetchedAt": "2026-12-29T23:03:25.350Z",
+      "fetchedAt": "2026-12-30T03:37:54.231Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -1663,7 +1663,7 @@
       "oblastSlug": "dnipro",
       "sourceName": "Yasno",
       "sourceUrl": "https://yasno.com.ua",
-      "fetchedAt": "2026-12-29T23:03:26.040Z",
+      "fetchedAt": "2026-12-30T03:37:54.865Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -2812,7 +2812,7 @@
       "oblastSlug": "dnipro",
       "sourceName": "Yasno",
       "sourceUrl": "https://cek.dp.ua",
-      "fetchedAt": "2026-12-29T23:03:26.527Z",
+      "fetchedAt": "2026-12-30T03:37:55.170Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -4382,7 +4382,7 @@
       "oblastSlug": "zaporizhzhia",
       "sourceName": "Запоріжжяобленерго",
       "sourceUrl": "https://www.zoe.com.ua",
-      "fetchedAt": "2026-12-29T23:03:38.656Z",
+      "fetchedAt": "2026-12-30T03:38:16.779Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -5153,7 +5153,7 @@
       "oblastSlug": "ivano-frankivsk",
       "sourceName": "Прикарпаттяобленерго",
       "sourceUrl": "https://oe.if.ua",
-      "fetchedAt": "2026-12-29T23:03:45.226Z",
+      "fetchedAt": "2026-12-30T03:38:22.385Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -5336,7 +5336,7 @@
       "oblastSlug": "kirovohrad",
       "sourceName": "Кіровоградобленерго",
       "sourceUrl": "https://kiroe.com.ua",
-      "fetchedAt": "2026-12-29T23:03:46.071Z",
+      "fetchedAt": "2026-12-30T03:38:23.112Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -6135,7 +6135,7 @@
       "oblastSlug": "mykolaiv",
       "sourceName": "Миколаївобленерго",
       "sourceUrl": "https://off.energy.mk.ua",
-      "fetchedAt": "2026-12-29T23:03:46.645Z",
+      "fetchedAt": "2026-12-30T03:38:23.676Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -8448,14 +8448,14 @@
       "oblastSlug": "rivne",
       "sourceName": "Рівнеобленерго",
       "sourceUrl": "https://www.roe.vsei.ua/disconnections",
-      "fetchedAt": "2026-12-29T23:03:59.552Z",
+      "fetchedAt": "2026-12-30T03:38:35.911Z",
       "ok": true,
       "error": null,
       "note": null,
       "queues": [
         {
           "queue": "1.1",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8469,7 +8469,7 @@
         },
         {
           "queue": "1.2",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8483,7 +8483,7 @@
         },
         {
           "queue": "2.1",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8497,7 +8497,7 @@
         },
         {
           "queue": "2.2",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8511,7 +8511,7 @@
         },
         {
           "queue": "3.1",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8525,7 +8525,7 @@
         },
         {
           "queue": "3.2",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8539,7 +8539,7 @@
         },
         {
           "queue": "4.1",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8553,7 +8553,7 @@
         },
         {
           "queue": "4.2",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8567,7 +8567,7 @@
         },
         {
           "queue": "5.1",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8581,7 +8581,7 @@
         },
         {
           "queue": "5.2",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8595,7 +8595,7 @@
         },
         {
           "queue": "6.1",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -8609,7 +8609,7 @@
         },
         {
           "queue": "6.2",
-          "updated": "2026-12-30T01:00:00+02:00",
+          "updated": "2026-12-30T05:30:00+02:00",
           "today": {
             "date": "2026-12-30",
             "status": "waiting",
@@ -9444,7 +9444,7 @@
       "oblastSlug": "khmelnytskyi",
       "sourceName": "Хмельницькобленерго",
       "sourceUrl": "https://hoe.com.ua",
-      "fetchedAt": "2026-12-29T23:04:00.434Z",
+      "fetchedAt": "2026-12-30T03:38:36.729Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -10215,7 +10215,7 @@
       "oblastSlug": "cherkasy",
       "sourceName": "Черкасиобленерго",
       "sourceUrl": "https://www.cherkasyoblenergo.com",
-      "fetchedAt": "2026-12-29T23:04:01.408Z",
+      "fetchedAt": "2026-12-30T03:38:37.562Z",
       "ok": true,
       "error": null,
       "note": null,
@@ -11757,7 +11757,7 @@
       "oblastSlug": "chernihiv",
       "sourceName": "Чернігівобленерго",
       "sourceUrl": "https://chernihivoblenergo.com.ua",
-      "fetchedAt": "2026-12-29T23:04:02.287Z",
+      "fetchedAt": "2026-12-30T03:38:38.506Z",
       "ok": true,
       "error": null,
       "note": null,
